@@ -1,0 +1,46 @@
+# ==============================================================================
+# .gitignore — Proyecto Unidad 3: Creación de un Dashboard Estratégico (UniPiloto)
+# Regla crítica: NUNCA subir datasets crudos pesados (~90 MB), CSV ni ZIP a GitHub
+# ==============================================================================
+
+# Carpeta de datos locales (se conservan únicamente subcarpetas vacías vía .gitkeep)
+data/*
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+!data/exports/
+data/exports/*
+!data/exports/.gitkeep
+
+# Archivos tabulares, comprimidos y paquetes de entrega
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.zip
+*.7z
+entregable_final/
+
+# Material institucional de consulta local
+docs/referencias/*OVA*.pdf
+
+# Entornos virtuales y caché de Python / Jupyter
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Archivos temporales de Windows, Office y Power BI local
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.bak
+*.log
+.vscode/
+.idea/
+**/.pbi/
+GEMINI.md
