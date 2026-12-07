@@ -1,0 +1,925 @@
+{
+    "compatibilityLevel":  1567,
+    "model":  {
+                  "culture":  "es-CO",
+                  "defaultPowerBIDataSourceVersion":  "powerBI_V3",
+                  "sourceQueryCulture":  "en-US",
+                  "dataAccessOptions":  {
+                                            "legacyRedirects":  true,
+                                            "returnErrorValuesAsNull":  true
+                                        },
+                  "expressions":  [
+                                      {
+                                          "name":  "RutaExports",
+                                          "kind":  "m",
+                                          "expression":  "\"E:\\unipiloto-bigdata-u3\\data\\exports\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+                                      }
+                                  ],
+                  "tables":  [
+                                 {
+                                     "name":  "gold_fact_operaciones",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Order_Item_Id",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Order_Item_Id"
+                                                     },
+                                                     {
+                                                         "name":  "Order_Id",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Order_Id"
+                                                     },
+                                                     {
+                                                         "name":  "Order_Date",
+                                                         "dataType":  "dateTime",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Order_Date",
+                                                         "formatString":  "Short Date"
+                                                     },
+                                                     {
+                                                         "name":  "Anio_Mes",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Anio_Mes"
+                                                     },
+                                                     {
+                                                         "name":  "Customer_Id",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Customer_Id"
+                                                     },
+                                                     {
+                                                         "name":  "Product_Card_Id",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Product_Card_Id"
+                                                     },
+                                                     {
+                                                         "name":  "Market",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Market"
+                                                     },
+                                                     {
+                                                         "name":  "Order_Region",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Order_Region"
+                                                     },
+                                                     {
+                                                         "name":  "Order_Country",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Order_Country"
+                                                     },
+                                                     {
+                                                         "name":  "Shipping_Mode",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Shipping_Mode"
+                                                     },
+                                                     {
+                                                         "name":  "Delivery_Status",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Delivery_Status"
+                                                     },
+                                                     {
+                                                         "name":  "Order_Status",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Order_Status"
+                                                     },
+                                                     {
+                                                         "name":  "Type",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Type"
+                                                     },
+                                                     {
+                                                         "name":  "Days_Shipment_Scheduled",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Days_Shipment_Scheduled"
+                                                     },
+                                                     {
+                                                         "name":  "Days_Shipping_Real",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Days_Shipping_Real"
+                                                     },
+                                                     {
+                                                         "name":  "Brecha_Dias_Envio",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Brecha_Dias_Envio"
+                                                     },
+                                                     {
+                                                         "name":  "Late_Delivery_Risk",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Late_Delivery_Risk"
+                                                     },
+                                                     {
+                                                         "name":  "Cumple_OTIF",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Cumple_OTIF"
+                                                     },
+                                                     {
+                                                         "name":  "Order_Item_Quantity",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Order_Item_Quantity",
+                                                         "formatString":  "#,0"
+                                                     },
+                                                     {
+                                                         "name":  "Sales",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Sales",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Order_Item_Discount",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Order_Item_Discount",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Order_Item_Discount_Rate",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Order_Item_Discount_Rate",
+                                                         "formatString":  "0.00%"
+                                                     },
+                                                     {
+                                                         "name":  "Order_Item_Total",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Order_Item_Total",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Benefit_Per_Order",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Benefit_Per_Order",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Margen_Operativo_Pct",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Margen_Operativo_Pct",
+                                                         "formatString":  "0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Es_Orden_Deficitaria",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Es_Orden_Deficitaria"
+                                                     },
+                                                     {
+                                                         "name":  "Prob_Retraso_ML",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Prob_Retraso_ML",
+                                                         "formatString":  "0.00%"
+                                                     },
+                                                     {
+                                                         "name":  "Nivel_Riesgo_ML",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Nivel_Riesgo_ML"
+                                                     },
+                                                     {
+                                                         "name":  "EstadoRentabilidad",
+                                                         "dataType":  "string",
+                                                         "type":  "calculated",
+                                                         "expression":  "IF(gold_fact_operaciones[Es_Orden_Deficitaria] = 1, \"Orden deficitaria (\u003c $0)\", \"Orden rentable (\u003e= $0)\")",
+                                                         "summarizeBy":  "none"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "gold_fact_operaciones",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "m",
+                                                                           "expression":  [
+                                                                                              "let",
+                                                                                              "    Origen = Csv.Document(File.Contents(RutaExports \u0026 \"\\gold_fact_operaciones.csv\"), [Delimiter=\",\", Columns=28, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                                                                                              "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                                                                                              "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"Order_Item_Id\", Int64.Type}, {\"Order_Id\", Int64.Type}, {\"Order_Date\", type date}, {\"Anio_Mes\", type text}, {\"Customer_Id\", Int64.Type}, {\"Product_Card_Id\", Int64.Type}, {\"Market\", type text}, {\"Order_Region\", type text}, {\"Order_Country\", type text}, {\"Shipping_Mode\", type text}, {\"Delivery_Status\", type text}, {\"Order_Status\", type text}, {\"Type\", type text}, {\"Days_Shipment_Scheduled\", Int64.Type}, {\"Days_Shipping_Real\", Int64.Type}, {\"Brecha_Dias_Envio\", Int64.Type}, {\"Late_Delivery_Risk\", Int64.Type}, {\"Cumple_OTIF\", Int64.Type}, {\"Order_Item_Quantity\", Int64.Type}, {\"Sales\", type number}, {\"Order_Item_Discount\", type number}, {\"Order_Item_Discount_Rate\", type number}, {\"Order_Item_Total\", type number}, {\"Benefit_Per_Order\", type number}, {\"Margen_Operativo_Pct\", type number}, {\"Es_Orden_Deficitaria\", Int64.Type}, {\"Prob_Retraso_ML\", type number}, {\"Nivel_Riesgo_ML\", type text}}, \"en-US\")",
+                                                                                              "in",
+                                                                                              "    Tipos"
+                                                                                          ]
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "gold_dim_productos",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Product_Card_Id",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Product_Card_Id",
+                                                         "isKey":  true
+                                                     },
+                                                     {
+                                                         "name":  "Product_Name",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Product_Name"
+                                                     },
+                                                     {
+                                                         "name":  "Category_Name",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Category_Name"
+                                                     },
+                                                     {
+                                                         "name":  "Department_Name",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Department_Name"
+                                                     },
+                                                     {
+                                                         "name":  "Precio_Lista_USD",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Precio_Lista_USD",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Total_Envios",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Total_Envios",
+                                                         "formatString":  "#,0"
+                                                     },
+                                                     {
+                                                         "name":  "Ventas_Netas_USD",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Ventas_Netas_USD",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Utilidad_Neta_USD",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Utilidad_Neta_USD",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Tasa_Retraso_Pct",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Tasa_Retraso_Pct",
+                                                         "formatString":  "0.00"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "gold_dim_productos",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "m",
+                                                                           "expression":  [
+                                                                                              "let",
+                                                                                              "    Origen = Csv.Document(File.Contents(RutaExports \u0026 \"\\gold_dim_productos.csv\"), [Delimiter=\",\", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                                                                                              "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                                                                                              "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"Product_Card_Id\", Int64.Type}, {\"Product_Name\", type text}, {\"Category_Name\", type text}, {\"Department_Name\", type text}, {\"Precio_Lista_USD\", type number}, {\"Total_Envios\", Int64.Type}, {\"Ventas_Netas_USD\", type number}, {\"Utilidad_Neta_USD\", type number}, {\"Tasa_Retraso_Pct\", type number}}, \"en-US\")",
+                                                                                              "in",
+                                                                                              "    Tipos"
+                                                                                          ]
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "gold_dim_clientes_clusters",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Customer_Id",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Customer_Id",
+                                                         "isKey":  true
+                                                     },
+                                                     {
+                                                         "name":  "Customer_Segment",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Customer_Segment"
+                                                     },
+                                                     {
+                                                         "name":  "Customer_Country",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Customer_Country"
+                                                     },
+                                                     {
+                                                         "name":  "Mercado_Principal",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Mercado_Principal"
+                                                     },
+                                                     {
+                                                         "name":  "Recencia_Dias",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Recencia_Dias",
+                                                         "formatString":  "#,0"
+                                                     },
+                                                     {
+                                                         "name":  "Frecuencia_Ordenes",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Frecuencia_Ordenes",
+                                                         "formatString":  "#,0.0"
+                                                     },
+                                                     {
+                                                         "name":  "Total_Items",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Total_Items",
+                                                         "formatString":  "#,0"
+                                                     },
+                                                     {
+                                                         "name":  "Ventas_Netas_USD",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Ventas_Netas_USD",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Utilidad_Neta_USD",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Utilidad_Neta_USD",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Tasa_Retraso_Sufrida_Pct",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Tasa_Retraso_Sufrida_Pct",
+                                                         "formatString":  "0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Descuento_Medio_Pct",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Descuento_Medio_Pct",
+                                                         "formatString":  "0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Recencia_Dias_Norm",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Recencia_Dias_Norm",
+                                                         "formatString":  "0.0000"
+                                                     },
+                                                     {
+                                                         "name":  "Frecuencia_Ordenes_Norm",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Frecuencia_Ordenes_Norm",
+                                                         "formatString":  "0.0000"
+                                                     },
+                                                     {
+                                                         "name":  "Ventas_Netas_USD_Norm",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Ventas_Netas_USD_Norm",
+                                                         "formatString":  "0.0000"
+                                                     },
+                                                     {
+                                                         "name":  "Utilidad_Neta_USD_Norm",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Utilidad_Neta_USD_Norm",
+                                                         "formatString":  "0.0000"
+                                                     },
+                                                     {
+                                                         "name":  "Tasa_Retraso_Sufrida_Pct_Norm",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Tasa_Retraso_Sufrida_Pct_Norm",
+                                                         "formatString":  "0.0000"
+                                                     },
+                                                     {
+                                                         "name":  "Cluster_Id",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Cluster_Id"
+                                                     },
+                                                     {
+                                                         "name":  "Segmento_KMeans",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Segmento_KMeans"
+                                                     },
+                                                     {
+                                                         "name":  "Score_Riesgo_Fuga",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "Score_Riesgo_Fuga",
+                                                         "formatString":  "0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Categoria_Riesgo_Fuga",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Categoria_Riesgo_Fuga"
+                                                     },
+                                                     {
+                                                         "name":  "CohorteMicroCluster",
+                                                         "dataType":  "string",
+                                                         "type":  "calculated",
+                                                         "expression":  "gold_dim_clientes_clusters[Mercado_Principal] \u0026 \" · \" \u0026 gold_dim_clientes_clusters[Customer_Segment] \u0026 \" · G\" \u0026 FORMAT(MOD(gold_dim_clientes_clusters[Customer_Id], 12) + 1, \"00\") \u0026 \" · \" \u0026 LEFT(gold_dim_clientes_clusters[Segmento_KMeans], 2)",
+                                                         "summarizeBy":  "none"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "gold_dim_clientes_clusters",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "m",
+                                                                           "expression":  [
+                                                                                              "let",
+                                                                                              "    Origen = Csv.Document(File.Contents(RutaExports \u0026 \"\\gold_dim_clientes_clusters.csv\"), [Delimiter=\",\", Columns=20, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                                                                                              "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                                                                                              "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"Customer_Id\", Int64.Type}, {\"Customer_Segment\", type text}, {\"Customer_Country\", type text}, {\"Mercado_Principal\", type text}, {\"Recencia_Dias\", Int64.Type}, {\"Frecuencia_Ordenes\", Int64.Type}, {\"Total_Items\", Int64.Type}, {\"Ventas_Netas_USD\", type number}, {\"Utilidad_Neta_USD\", type number}, {\"Tasa_Retraso_Sufrida_Pct\", type number}, {\"Descuento_Medio_Pct\", type number}, {\"Recencia_Dias_Norm\", type number}, {\"Frecuencia_Ordenes_Norm\", type number}, {\"Ventas_Netas_USD_Norm\", type number}, {\"Utilidad_Neta_USD_Norm\", type number}, {\"Tasa_Retraso_Sufrida_Pct_Norm\", type number}, {\"Cluster_Id\", Int64.Type}, {\"Segmento_KMeans\", type text}, {\"Score_Riesgo_Fuga\", type number}, {\"Categoria_Riesgo_Fuga\", type text}}, \"en-US\")",
+                                                                                              "in",
+                                                                                              "    Tipos"
+                                                                                          ]
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "gold_pronostico_mensual",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Anio_Mes",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Anio_Mes"
+                                                     },
+                                                     {
+                                                         "name":  "Fecha_Mes",
+                                                         "dataType":  "dateTime",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Fecha_Mes",
+                                                         "formatString":  "Short Date"
+                                                     },
+                                                     {
+                                                         "name":  "Tipo_Registro",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Tipo_Registro"
+                                                     },
+                                                     {
+                                                         "name":  "Ventas_Reales_USD",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Ventas_Reales_USD",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Utilidad_Real_USD",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Utilidad_Real_USD",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Ordenes_Unicas",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Ordenes_Unicas",
+                                                         "formatString":  "#,0"
+                                                     },
+                                                     {
+                                                         "name":  "OTIF_Pct",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "average",
+                                                         "sourceColumn":  "OTIF_Pct",
+                                                         "formatString":  "0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Ventas_Modelo_USD",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "Ventas_Modelo_USD",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "IC95_Inf_USD",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "IC95_Inf_USD",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "IC95_Sup_USD",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "sum",
+                                                         "sourceColumn":  "IC95_Sup_USD",
+                                                         "formatString":  "\"$\"#,0.00"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "gold_pronostico_mensual",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "m",
+                                                                           "expression":  [
+                                                                                              "let",
+                                                                                              "    Origen = Csv.Document(File.Contents(RutaExports \u0026 \"\\gold_pronostico_mensual.csv\"), [Delimiter=\",\", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                                                                                              "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                                                                                              "    ReemplazoVacios = Table.ReplaceValue(Encabezados, \"\", null, Replacer.ReplaceValue, {\"Ventas_Reales_USD\", \"Utilidad_Real_USD\", \"Ordenes_Unicas\", \"OTIF_Pct\"}), ",
+                                                                                              "    Tipos = Table.TransformColumnTypes(ReemplazoVacios, {{\"Anio_Mes\", type text}, {\"Fecha_Mes\", type date}, {\"Tipo_Registro\", type text}, {\"Ventas_Reales_USD\", type number}, {\"Utilidad_Real_USD\", type number}, {\"Ordenes_Unicas\", type number}, {\"OTIF_Pct\", type number}, {\"Ventas_Modelo_USD\", type number}, {\"IC95_Inf_USD\", type number}, {\"IC95_Sup_USD\", type number}}, \"en-US\")",
+                                                                                              "in",
+                                                                                              "    Tipos"
+                                                                                          ]
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "auditoria_sesgos_ova",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Tipo_Sesgo_OVA",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Tipo_Sesgo_OVA"
+                                                     },
+                                                     {
+                                                         "name":  "Evidencia_Cuantitativa",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Evidencia_Cuantitativa"
+                                                     },
+                                                     {
+                                                         "name":  "Impacto_En_Decisiones",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Impacto_En_Decisiones"
+                                                     },
+                                                     {
+                                                         "name":  "Mitigacion_Aplicada",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Mitigacion_Aplicada"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "auditoria_sesgos_ova",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "m",
+                                                                           "expression":  [
+                                                                                              "let",
+                                                                                              "    Origen = Csv.Document(File.Contents(RutaExports \u0026 \"\\auditoria_sesgos_ova.csv\"), [Delimiter=\",\", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                                                                                              "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                                                                                              "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"Tipo_Sesgo_OVA\", type text}, {\"Evidencia_Cuantitativa\", type text}, {\"Impacto_En_Decisiones\", type text}, {\"Mitigacion_Aplicada\", type text}}, \"en-US\")",
+                                                                                              "in",
+                                                                                              "    Tipos"
+                                                                                          ]
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "auditoria_metricas_ml",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Indicador",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Indicador"
+                                                     },
+                                                     {
+                                                         "name":  "Valor",
+                                                         "dataType":  "double",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Valor",
+                                                         "formatString":  "#,0.##"
+                                                     },
+                                                     {
+                                                         "name":  "Unidad",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Unidad"
+                                                     },
+                                                     {
+                                                         "name":  "Detalle",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "sourceColumn":  "Detalle"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "auditoria_metricas_ml",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "m",
+                                                                           "expression":  [
+                                                                                              "let",
+                                                                                              "    Origen = Csv.Document(File.Contents(RutaExports \u0026 \"\\auditoria_metricas_ml.csv\"), [Delimiter=\",\", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                                                                                              "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                                                                                              "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"Indicador\", type text}, {\"Valor\", type number}, {\"Unidad\", type text}, {\"Detalle\", type text}}, \"en-US\")",
+                                                                                              "in",
+                                                                                              "    Tipos"
+                                                                                          ]
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "dim_calendario",
+                                     "dataCategory":  "Time",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Date",
+                                                         "dataType":  "dateTime",
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn",
+                                                         "sourceColumn":  "[Date]",
+                                                         "formatString":  "Short Date",
+                                                         "isKey":  true
+                                                     },
+                                                     {
+                                                         "name":  "Anio",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn",
+                                                         "sourceColumn":  "[Anio]",
+                                                         "formatString":  "0"
+                                                     },
+                                                     {
+                                                         "name":  "NumMes",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn",
+                                                         "sourceColumn":  "[NumMes]",
+                                                         "formatString":  "0"
+                                                     },
+                                                     {
+                                                         "name":  "NombreMes",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn",
+                                                         "sourceColumn":  "[NombreMes]",
+                                                         "sortByColumn":  "NumMes"
+                                                     },
+                                                     {
+                                                         "name":  "MesCorto",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn",
+                                                         "sourceColumn":  "[MesCorto]",
+                                                         "sortByColumn":  "AnioMesOrden"
+                                                     },
+                                                     {
+                                                         "name":  "AnioMesOrden",
+                                                         "dataType":  "int64",
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn",
+                                                         "sourceColumn":  "[AnioMesOrden]",
+                                                         "formatString":  "0"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "dim_calendario",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "calculated",
+                                                                           "expression":  [
+                                                                                              "VAR FechaMin = MIN(gold_fact_operaciones[Order_Date])",
+                                                                                              "VAR FechaMax = MAX(gold_fact_operaciones[Order_Date])",
+                                                                                              "RETURN",
+                                                                                              "ADDCOLUMNS(",
+                                                                                              "    CALENDAR(FechaMin, FechaMax),",
+                                                                                              "    \"Anio\", YEAR([Date]),",
+                                                                                              "    \"NumMes\", MONTH([Date]),",
+                                                                                              "    \"NombreMes\", FORMAT([Date], \"mmmm\", \"es-ES\"),",
+                                                                                              "    \"MesCorto\", FORMAT([Date], \"mmm yyyy\", \"es-ES\"),",
+                                                                                              "    \"AnioMesOrden\", YEAR([Date]) * 100 + MONTH([Date])",
+                                                                                              ")"
+                                                                                          ]
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "_Medidas",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "_Dummy",
+                                                         "dataType":  "string",
+                                                         "summarizeBy":  "none",
+                                                         "type":  "calculatedTableColumn",
+                                                         "sourceColumn":  "[_Dummy]",
+                                                         "isHidden":  true
+                                                     }
+                                                 ],
+                                     "measures":  [
+                                                      {
+                                                          "name":  "Total Envios",
+                                                          "expression":  "COUNTROWS(gold_fact_operaciones)",
+                                                          "formatString":  "#,0",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "Ordenes Unicas",
+                                                          "expression":  "DISTINCTCOUNT(gold_fact_operaciones[Order_Id])",
+                                                          "formatString":  "#,0",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "Facturacion Neta",
+                                                          "expression":  "SUM(gold_fact_operaciones[Order_Item_Total])",
+                                                          "formatString":  "\"$\"#,0.00;-\"$\"#,0.00;\"$\"0.00",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "Utilidad Operativa Neta",
+                                                          "expression":  "SUM(gold_fact_operaciones[Benefit_Per_Order])",
+                                                          "formatString":  "\"$\"#,0.00;-\"$\"#,0.00;\"$\"0.00",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "Margen Operativo %",
+                                                          "expression":  "DIVIDE([Utilidad Operativa Neta], [Facturacion Neta], 0)",
+                                                          "formatString":  "0.00%",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "Cumplimiento OTIF %",
+                                                          "expression":  "AVERAGE(gold_fact_operaciones[Cumple_OTIF])",
+                                                          "formatString":  "0.00%",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "Tasa Retraso %",
+                                                          "expression":  "AVERAGE(gold_fact_operaciones[Late_Delivery_Risk])",
+                                                          "formatString":  "0.00%",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "Brecha Media Dias",
+                                                          "expression":  "AVERAGE(gold_fact_operaciones[Brecha_Dias_Envio])",
+                                                          "formatString":  "+0.00;-0.00;0.00",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "Erosion por Perdidas",
+                                                          "expression":  "CALCULATE(SUM(gold_fact_operaciones[Benefit_Per_Order]), gold_fact_operaciones[Es_Orden_Deficitaria] = 1)",
+                                                          "formatString":  "\"$\"#,0.00;-\"$\"#,0.00;\"$\"0.00",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "Lineas con Perdida",
+                                                          "expression":  "CALCULATE(COUNTROWS(gold_fact_operaciones), gold_fact_operaciones[Es_Orden_Deficitaria] = 1)",
+                                                          "formatString":  "#,0",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "% Ordenes con Perdida",
+                                                          "expression":  "DIVIDE([Lineas con Perdida], [Total Envios], 0)",
+                                                          "formatString":  "0.00%",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "MAPE Pronostico",
+                                                          "expression":  "DIVIDE(CALCULATE(MAX(auditoria_metricas_ml[Valor]), auditoria_metricas_ml[Indicador] = \"MAPE Pronóstico Mensual (Backtest 6m)\"), 100, 0)",
+                                                          "formatString":  "0.00%",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "Ventas Historicas Reales",
+                                                          "expression":  "SUM(gold_pronostico_mensual[Ventas_Reales_USD])",
+                                                          "formatString":  "\"$\"#,0",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "Tendencia y Pronostico H1-2018",
+                                                          "expression":  "SUM(gold_pronostico_mensual[Ventas_Modelo_USD])",
+                                                          "formatString":  "\"$\"#,0",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "Utilidad Top 7 Categorias",
+                                                          "expression":  "VAR R = RANKX(ALLSELECTED(gold_dim_productos[Category_Name]), [Utilidad Operativa Neta], , DESC, Dense) RETURN IF(R \u003c= 7, [Utilidad Operativa Neta], BLANK())",
+                                                          "formatString":  "\"$\"#,0;-\"$\"#,0;\"$\"0",
+                                                          "displayFolder":  "01_Operacion_Pronostico"
+                                                      },
+                                                      {
+                                                          "name":  "ROC-AUC Random Forest",
+                                                          "expression":  "DIVIDE(CALCULATE(MAX(auditoria_metricas_ml[Valor]), auditoria_metricas_ml[Indicador] = \"ROC-AUC Random Forest Retrasos\"), 100, 0)",
+                                                          "formatString":  "0.00%",
+                                                          "displayFolder":  "02_ML_Clusters"
+                                                      },
+                                                      {
+                                                          "name":  "Envios Riesgo Critico ML",
+                                                          "expression":  "CALCULATE(COUNTROWS(gold_fact_operaciones), gold_fact_operaciones[Nivel_Riesgo_ML] = \"Crítico (\u003e=75%)\")",
+                                                          "formatString":  "#,0",
+                                                          "displayFolder":  "02_ML_Clusters"
+                                                      },
+                                                      {
+                                                          "name":  "Probabilidad Media Retraso ML",
+                                                          "expression":  "AVERAGE(gold_fact_operaciones[Prob_Retraso_ML])",
+                                                          "formatString":  "0.00%",
+                                                          "displayFolder":  "02_ML_Clusters"
+                                                      },
+                                                      {
+                                                          "name":  "Clientes Perfilados",
+                                                          "expression":  "COUNTROWS(gold_dim_clientes_clusters)",
+                                                          "formatString":  "#,0",
+                                                          "displayFolder":  "02_ML_Clusters"
+                                                      },
+                                                      {
+                                                          "name":  "Ingresos Cluster En Fuga",
+                                                          "expression":  "CALCULATE(SUM(gold_dim_clientes_clusters[Ventas_Netas_USD]), gold_dim_clientes_clusters[Segmento_KMeans] = \"C4 - En Fuga / Inactivos Recientes\")",
+                                                          "formatString":  "\"$\"#,0.00;-\"$\"#,0.00;\"$\"0.00",
+                                                          "displayFolder":  "02_ML_Clusters"
+                                                      },
+                                                      {
+                                                          "name":  "Retraso Sufrido Cliente %",
+                                                          "expression":  "DIVIDE(AVERAGE(gold_dim_clientes_clusters[Tasa_Retraso_Sufrida_Pct]), 100, 0)",
+                                                          "formatString":  "0.0%",
+                                                          "displayFolder":  "02_ML_Clusters"
+                                                      },
+                                                      {
+                                                          "name":  "Score Medio Riesgo Fuga",
+                                                          "expression":  "AVERAGE(gold_dim_clientes_clusters[Score_Riesgo_Fuga])",
+                                                          "formatString":  "0.0",
+                                                          "displayFolder":  "02_ML_Clusters"
+                                                      },
+                                                      {
+                                                          "name":  "Recencia Media Cliente",
+                                                          "expression":  "AVERAGE(gold_dim_clientes_clusters[Recencia_Dias])",
+                                                          "formatString":  "#,0.0",
+                                                          "displayFolder":  "02_ML_Clusters"
+                                                      },
+                                                      {
+                                                          "name":  "Ventas Cluster",
+                                                          "expression":  "SUM(gold_dim_clientes_clusters[Ventas_Netas_USD])",
+                                                          "formatString":  "\"$\"#,0",
+                                                          "displayFolder":  "02_ML_Clusters"
+                                                      }
+                                                  ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "_Medidas",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "calculated",
+                                                                           "expression":  "DATATABLE(\"_Dummy\", STRING, {{\"Medidas\"}})"
+                                                                       }
+                                                        }
+                                                    ]
+                                 }
+                             ],
+                  "relationships":  [
+                                        {
+                                            "name":  "rel_prod_op",
+                                            "fromTable":  "gold_fact_operaciones",
+                                            "fromColumn":  "Product_Card_Id",
+                                            "toTable":  "gold_dim_productos",
+                                            "toColumn":  "Product_Card_Id"
+                                        },
+                                        {
+                                            "name":  "rel_cli_op",
+                                            "fromTable":  "gold_fact_operaciones",
+                                            "fromColumn":  "Customer_Id",
+                                            "toTable":  "gold_dim_clientes_clusters",
+                                            "toColumn":  "Customer_Id"
+                                        },
+                                        {
+                                            "name":  "rel_cal_op",
+                                            "fromTable":  "gold_fact_operaciones",
+                                            "fromColumn":  "Order_Date",
+                                            "toTable":  "dim_calendario",
+                                            "toColumn":  "Date"
+                                        }
+                                    ]
+              }
+}
